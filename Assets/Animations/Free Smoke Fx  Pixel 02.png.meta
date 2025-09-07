@@ -1,0 +1,5347 @@
+fileFormatVersion: 2
+guid: 5bd80ba3b2f1728429f3432f16470f8e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5016389779480605828
+    second: Free Smoke Fx  Pixel 02_0
+  - first:
+      213: -9123028479752073814
+    second: Free Smoke Fx  Pixel 02_1
+  - first:
+      213: 5076083783592968843
+    second: Free Smoke Fx  Pixel 02_2
+  - first:
+      213: 6077011596426112894
+    second: Free Smoke Fx  Pixel 02_3
+  - first:
+      213: 9072618558055001997
+    second: Free Smoke Fx  Pixel 02_4
+  - first:
+      213: -4757824355249951973
+    second: Free Smoke Fx  Pixel 02_5
+  - first:
+      213: 4842239628286081841
+    second: Free Smoke Fx  Pixel 02_6
+  - first:
+      213: 7542873592473692833
+    second: Free Smoke Fx  Pixel 02_7
+  - first:
+      213: -3770203092665967749
+    second: Free Smoke Fx  Pixel 02_8
+  - first:
+      213: 4136026983776839285
+    second: Free Smoke Fx  Pixel 02_9
+  - first:
+      213: -904162765637676129
+    second: Free Smoke Fx  Pixel 02_10
+  - first:
+      213: -4432878792889199919
+    second: Free Smoke Fx  Pixel 02_11
+  - first:
+      213: 4339980563234749653
+    second: Free Smoke Fx  Pixel 02_12
+  - first:
+      213: 6455053728438538835
+    second: Free Smoke Fx  Pixel 02_13
+  - first:
+      213: -3646190139188434854
+    second: Free Smoke Fx  Pixel 02_14
+  - first:
+      213: -7732087242191989598
+    second: Free Smoke Fx  Pixel 02_15
+  - first:
+      213: -2824623395181348464
+    second: Free Smoke Fx  Pixel 02_16
+  - first:
+      213: 7672087981093922305
+    second: Free Smoke Fx  Pixel 02_17
+  - first:
+      213: 4800999436485542185
+    second: Free Smoke Fx  Pixel 02_18
+  - first:
+      213: 4873648556240387269
+    second: Free Smoke Fx  Pixel 02_19
+  - first:
+      213: 6472109313134903220
+    second: Free Smoke Fx  Pixel 02_20
+  - first:
+      213: 1791482292399359684
+    second: Free Smoke Fx  Pixel 02_21
+  - first:
+      213: -4142780889551459454
+    second: Free Smoke Fx  Pixel 02_22
+  - first:
+      213: -7447464372826252259
+    second: Free Smoke Fx  Pixel 02_23
+  - first:
+      213: -2932479198660205999
+    second: Free Smoke Fx  Pixel 02_24
+  - first:
+      213: -8199948300640645650
+    second: Free Smoke Fx  Pixel 02_25
+  - first:
+      213: -6996267136584591324
+    second: Free Smoke Fx  Pixel 02_26
+  - first:
+      213: 5293830483088543927
+    second: Free Smoke Fx  Pixel 02_27
+  - first:
+      213: -6172085069086642961
+    second: Free Smoke Fx  Pixel 02_28
+  - first:
+      213: -6399996536381235099
+    second: Free Smoke Fx  Pixel 02_29
+  - first:
+      213: -3438559496824851659
+    second: Free Smoke Fx  Pixel 02_30
+  - first:
+      213: -7905456415744833134
+    second: Free Smoke Fx  Pixel 02_31
+  - first:
+      213: -3819785986751820387
+    second: Free Smoke Fx  Pixel 02_32
+  - first:
+      213: -8175299578691660730
+    second: Free Smoke Fx  Pixel 02_33
+  - first:
+      213: -6421793387882969416
+    second: Free Smoke Fx  Pixel 02_34
+  - first:
+      213: 6820696242109629705
+    second: Free Smoke Fx  Pixel 02_35
+  - first:
+      213: -7225555708938433208
+    second: Free Smoke Fx  Pixel 02_36
+  - first:
+      213: -185778117023068298
+    second: Free Smoke Fx  Pixel 02_37
+  - first:
+      213: -8369763971531495374
+    second: Free Smoke Fx  Pixel 02_38
+  - first:
+      213: 9140836917717949997
+    second: Free Smoke Fx  Pixel 02_39
+  - first:
+      213: 2723262531925583416
+    second: Free Smoke Fx  Pixel 02_40
+  - first:
+      213: 7189550347818074290
+    second: Free Smoke Fx  Pixel 02_41
+  - first:
+      213: 7392216614216591950
+    second: Free Smoke Fx  Pixel 02_42
+  - first:
+      213: -4517897826954177013
+    second: Free Smoke Fx  Pixel 02_43
+  - first:
+      213: 4385532773205940274
+    second: Free Smoke Fx  Pixel 02_44
+  - first:
+      213: -8997951178958644898
+    second: Free Smoke Fx  Pixel 02_45
+  - first:
+      213: -2559093859341740980
+    second: Free Smoke Fx  Pixel 02_46
+  - first:
+      213: -7891836499492721813
+    second: Free Smoke Fx  Pixel 02_47
+  - first:
+      213: -446559100660736410
+    second: Free Smoke Fx  Pixel 02_48
+  - first:
+      213: -243277647526832946
+    second: Free Smoke Fx  Pixel 02_49
+  - first:
+      213: -5039435572562242567
+    second: Free Smoke Fx  Pixel 02_50
+  - first:
+      213: -4486117197795031981
+    second: Free Smoke Fx  Pixel 02_51
+  - first:
+      213: -7087947120196679990
+    second: Free Smoke Fx  Pixel 02_52
+  - first:
+      213: -3705999112992208172
+    second: Free Smoke Fx  Pixel 02_53
+  - first:
+      213: -8170734925805175441
+    second: Free Smoke Fx  Pixel 02_54
+  - first:
+      213: 91424125712485519
+    second: Free Smoke Fx  Pixel 02_55
+  - first:
+      213: -5967059492441341769
+    second: Free Smoke Fx  Pixel 02_56
+  - first:
+      213: 4652320717668008541
+    second: Free Smoke Fx  Pixel 02_57
+  - first:
+      213: 1815226235765483829
+    second: Free Smoke Fx  Pixel 02_58
+  - first:
+      213: 8337495561378792928
+    second: Free Smoke Fx  Pixel 02_59
+  - first:
+      213: -8574155075756396220
+    second: Free Smoke Fx  Pixel 02_60
+  - first:
+      213: 837988652244354136
+    second: Free Smoke Fx  Pixel 02_61
+  - first:
+      213: 6960540532627497479
+    second: Free Smoke Fx  Pixel 02_62
+  - first:
+      213: -2486634634824845281
+    second: Free Smoke Fx  Pixel 02_63
+  - first:
+      213: -294972092584140225
+    second: Free Smoke Fx  Pixel 02_64
+  - first:
+      213: -3306146416712330922
+    second: Free Smoke Fx  Pixel 02_65
+  - first:
+      213: -214330570977994103
+    second: Free Smoke Fx  Pixel 02_66
+  - first:
+      213: -6586824737506808400
+    second: Free Smoke Fx  Pixel 02_67
+  - first:
+      213: 3986236198558315870
+    second: Free Smoke Fx  Pixel 02_68
+  - first:
+      213: -7045096626709842838
+    second: Free Smoke Fx  Pixel 02_69
+  - first:
+      213: -1277720068479682328
+    second: Free Smoke Fx  Pixel 02_70
+  - first:
+      213: -906989364021533405
+    second: Free Smoke Fx  Pixel 02_71
+  - first:
+      213: -480169791414179389
+    second: Free Smoke Fx  Pixel 02_72
+  - first:
+      213: 9065620656566962830
+    second: Free Smoke Fx  Pixel 02_73
+  - first:
+      213: -1795123251008410070
+    second: Free Smoke Fx  Pixel 02_74
+  - first:
+      213: 1046602513382768777
+    second: Free Smoke Fx  Pixel 02_75
+  - first:
+      213: -4655402236739935166
+    second: Free Smoke Fx  Pixel 02_76
+  - first:
+      213: -492962865687857606
+    second: Free Smoke Fx  Pixel 02_77
+  - first:
+      213: -6102100182849363670
+    second: Free Smoke Fx  Pixel 02_78
+  - first:
+      213: 2228478314790753570
+    second: Free Smoke Fx  Pixel 02_79
+  - first:
+      213: -5925321358576208093
+    second: Free Smoke Fx  Pixel 02_80
+  - first:
+      213: 3197829845715534070
+    second: Free Smoke Fx  Pixel 02_81
+  - first:
+      213: -2491564854876043257
+    second: Free Smoke Fx  Pixel 02_82
+  - first:
+      213: -2873315812509676378
+    second: Free Smoke Fx  Pixel 02_83
+  - first:
+      213: 3242737350757599060
+    second: Free Smoke Fx  Pixel 02_84
+  - first:
+      213: 1238226148938145330
+    second: Free Smoke Fx  Pixel 02_85
+  - first:
+      213: 8627813750966403966
+    second: Free Smoke Fx  Pixel 02_86
+  - first:
+      213: 4368966062273031760
+    second: Free Smoke Fx  Pixel 02_87
+  - first:
+      213: -9104368121566758213
+    second: Free Smoke Fx  Pixel 02_88
+  - first:
+      213: 8454398518667301618
+    second: Free Smoke Fx  Pixel 02_89
+  - first:
+      213: 467311455720779918
+    second: Free Smoke Fx  Pixel 02_90
+  - first:
+      213: -1978510606585130710
+    second: Free Smoke Fx  Pixel 02_91
+  - first:
+      213: -7818202977034569310
+    second: Free Smoke Fx  Pixel 02_92
+  - first:
+      213: 8086629352046303840
+    second: Free Smoke Fx  Pixel 02_93
+  - first:
+      213: -846271028272173808
+    second: Free Smoke Fx  Pixel 02_94
+  - first:
+      213: -3935923584069744773
+    second: Free Smoke Fx  Pixel 02_95
+  - first:
+      213: -1684513006180344459
+    second: Free Smoke Fx  Pixel 02_96
+  - first:
+      213: 3014925351299948128
+    second: Free Smoke Fx  Pixel 02_97
+  - first:
+      213: 2138934357500596718
+    second: Free Smoke Fx  Pixel 02_98
+  - first:
+      213: 8555524440543896768
+    second: Free Smoke Fx  Pixel 02_99
+  - first:
+      213: 842621929339051642
+    second: Free Smoke Fx  Pixel 02_100
+  - first:
+      213: -1344110296912490701
+    second: Free Smoke Fx  Pixel 02_101
+  - first:
+      213: -8383133676427963196
+    second: Free Smoke Fx  Pixel 02_102
+  - first:
+      213: -52108654127594812
+    second: Free Smoke Fx  Pixel 02_103
+  - first:
+      213: -503314242183404308
+    second: Free Smoke Fx  Pixel 02_104
+  - first:
+      213: 84813131640393507
+    second: Free Smoke Fx  Pixel 02_105
+  - first:
+      213: -5895449358863269715
+    second: Free Smoke Fx  Pixel 02_106
+  - first:
+      213: 6838397618238373421
+    second: Free Smoke Fx  Pixel 02_107
+  - first:
+      213: 6797946343441524191
+    second: Free Smoke Fx  Pixel 02_108
+  - first:
+      213: -7393629064401156042
+    second: Free Smoke Fx  Pixel 02_109
+  - first:
+      213: 2943039048264128463
+    second: Free Smoke Fx  Pixel 02_110
+  - first:
+      213: 6383360995791352950
+    second: Free Smoke Fx  Pixel 02_111
+  - first:
+      213: 8838102719328178902
+    second: Free Smoke Fx  Pixel 02_112
+  - first:
+      213: 5767464715574365884
+    second: Free Smoke Fx  Pixel 02_113
+  - first:
+      213: -5412187796997324694
+    second: Free Smoke Fx  Pixel 02_114
+  - first:
+      213: 2237298849696509947
+    second: Free Smoke Fx  Pixel 02_115
+  - first:
+      213: -1463008170969773331
+    second: Free Smoke Fx  Pixel 02_116
+  - first:
+      213: 1032032747555200180
+    second: Free Smoke Fx  Pixel 02_117
+  - first:
+      213: -5369734607962831092
+    second: Free Smoke Fx  Pixel 02_118
+  - first:
+      213: -2418448454767031464
+    second: Free Smoke Fx  Pixel 02_119
+  - first:
+      213: -1390029076249235809
+    second: Free Smoke Fx  Pixel 02_120
+  - first:
+      213: 8453309316378501767
+    second: Free Smoke Fx  Pixel 02_121
+  - first:
+      213: -4724840100129557441
+    second: Free Smoke Fx  Pixel 02_122
+  - first:
+      213: 2415675743938243090
+    second: Free Smoke Fx  Pixel 02_123
+  - first:
+      213: -998302634832168913
+    second: Free Smoke Fx  Pixel 02_124
+  - first:
+      213: 1093071797803914845
+    second: Free Smoke Fx  Pixel 02_125
+  - first:
+      213: -8973897137919310283
+    second: Free Smoke Fx  Pixel 02_126
+  - first:
+      213: 8821046733376600308
+    second: Free Smoke Fx  Pixel 02_127
+  - first:
+      213: -8982882824572778726
+    second: Free Smoke Fx  Pixel 02_128
+  - first:
+      213: -3093306696618554200
+    second: Free Smoke Fx  Pixel 02_129
+  - first:
+      213: -5270393603242515992
+    second: Free Smoke Fx  Pixel 02_130
+  - first:
+      213: 2241472114972568968
+    second: Free Smoke Fx  Pixel 02_131
+  - first:
+      213: -3269048700441034923
+    second: Free Smoke Fx  Pixel 02_132
+  - first:
+      213: 4031131588030910204
+    second: Free Smoke Fx  Pixel 02_133
+  - first:
+      213: 4806802670874682877
+    second: Free Smoke Fx  Pixel 02_134
+  - first:
+      213: 7476648842725738783
+    second: Free Smoke Fx  Pixel 02_135
+  - first:
+      213: -8125718479802043785
+    second: Free Smoke Fx  Pixel 02_136
+  - first:
+      213: -1697670818621483202
+    second: Free Smoke Fx  Pixel 02_137
+  - first:
+      213: 1858484253983165878
+    second: Free Smoke Fx  Pixel 02_138
+  - first:
+      213: -2365717775551348427
+    second: Free Smoke Fx  Pixel 02_139
+  - first:
+      213: -523489383547427954
+    second: Free Smoke Fx  Pixel 02_140
+  - first:
+      213: -6802381900042656693
+    second: Free Smoke Fx  Pixel 02_141
+  - first:
+      213: 8934148126769083977
+    second: Free Smoke Fx  Pixel 02_142
+  - first:
+      213: -5915729407974236262
+    second: Free Smoke Fx  Pixel 02_143
+  - first:
+      213: 2236832755503135451
+    second: Free Smoke Fx  Pixel 02_144
+  - first:
+      213: 7198158205131789599
+    second: Free Smoke Fx  Pixel 02_145
+  - first:
+      213: 8754221972465440867
+    second: Free Smoke Fx  Pixel 02_146
+  - first:
+      213: 8492247483331481902
+    second: Free Smoke Fx  Pixel 02_147
+  - first:
+      213: -4094480853079983647
+    second: Free Smoke Fx  Pixel 02_148
+  - first:
+      213: -6436703213868918974
+    second: Free Smoke Fx  Pixel 02_149
+  - first:
+      213: -6565678741393211719
+    second: Free Smoke Fx  Pixel 02_150
+  - first:
+      213: -7833895981082879415
+    second: Free Smoke Fx  Pixel 02_151
+  - first:
+      213: -2506033426699983592
+    second: Free Smoke Fx  Pixel 02_152
+  - first:
+      213: 1269958506121113909
+    second: Free Smoke Fx  Pixel 02_153
+  - first:
+      213: -4005149068979260794
+    second: Free Smoke Fx  Pixel 02_154
+  - first:
+      213: -3713127277807047562
+    second: Free Smoke Fx  Pixel 02_155
+  - first:
+      213: -1463643357227483574
+    second: Free Smoke Fx  Pixel 02_156
+  - first:
+      213: 7727751783381793259
+    second: Free Smoke Fx  Pixel 02_157
+  - first:
+      213: -6670967863031150529
+    second: Free Smoke Fx  Pixel 02_158
+  - first:
+      213: -45701972674965928
+    second: Free Smoke Fx  Pixel 02_159
+  - first:
+      213: 1123186632861061324
+    second: Free Smoke Fx  Pixel 02_160
+  - first:
+      213: 1611094435303899679
+    second: Free Smoke Fx  Pixel 02_161
+  - first:
+      213: -1329011009641114754
+    second: Free Smoke Fx  Pixel 02_162
+  - first:
+      213: -6482355951988468578
+    second: Free Smoke Fx  Pixel 02_163
+  - first:
+      213: -7007428441812083099
+    second: Free Smoke Fx  Pixel 02_164
+  - first:
+      213: 6939789225320490121
+    second: Free Smoke Fx  Pixel 02_165
+  - first:
+      213: -504325182953838997
+    second: Free Smoke Fx  Pixel 02_166
+  - first:
+      213: -1301561267204239102
+    second: Free Smoke Fx  Pixel 02_167
+  - first:
+      213: 4627313356001141103
+    second: Free Smoke Fx  Pixel 02_168
+  - first:
+      213: 6597971777155495029
+    second: Free Smoke Fx  Pixel 02_169
+  - first:
+      213: -126808439525550943
+    second: Free Smoke Fx  Pixel 02_170
+  - first:
+      213: -818328326650665675
+    second: Free Smoke Fx  Pixel 02_171
+  - first:
+      213: 1143360922396014155
+    second: Free Smoke Fx  Pixel 02_172
+  - first:
+      213: -1586727556047563552
+    second: Free Smoke Fx  Pixel 02_173
+  - first:
+      213: 7344789003961766949
+    second: Free Smoke Fx  Pixel 02_174
+  - first:
+      213: 2861705873814463231
+    second: Free Smoke Fx  Pixel 02_175
+  - first:
+      213: -402662268437758230
+    second: Free Smoke Fx  Pixel 02_176
+  - first:
+      213: -8055524910604656579
+    second: Free Smoke Fx  Pixel 02_177
+  - first:
+      213: -6923523568832239388
+    second: Free Smoke Fx  Pixel 02_178
+  - first:
+      213: -2640335417004212970
+    second: Free Smoke Fx  Pixel 02_179
+  - first:
+      213: 6223700550937462438
+    second: Free Smoke Fx  Pixel 02_180
+  - first:
+      213: 8870474114520377748
+    second: Free Smoke Fx  Pixel 02_181
+  - first:
+      213: -4864908432516299006
+    second: Free Smoke Fx  Pixel 02_182
+  - first:
+      213: -3950571573701926646
+    second: Free Smoke Fx  Pixel 02_183
+  - first:
+      213: 5569529496569462706
+    second: Free Smoke Fx  Pixel 02_184
+  - first:
+      213: -633119118499957945
+    second: Free Smoke Fx  Pixel 02_185
+  - first:
+      213: -5547154068533610703
+    second: Free Smoke Fx  Pixel 02_186
+  - first:
+      213: -5285060894636899464
+    second: Free Smoke Fx  Pixel 02_187
+  - first:
+      213: 6379140177207141669
+    second: Free Smoke Fx  Pixel 02_188
+  - first:
+      213: 460067000199549444
+    second: Free Smoke Fx  Pixel 02_189
+  - first:
+      213: 3715529037775880215
+    second: Free Smoke Fx  Pixel 02_190
+  - first:
+      213: -8542186416831279744
+    second: Free Smoke Fx  Pixel 02_191
+  - first:
+      213: -3294802143003303215
+    second: Free Smoke Fx  Pixel 02_192
+  - first:
+      213: -2162752465058162184
+    second: Free Smoke Fx  Pixel 02_193
+  - first:
+      213: -5056614617033125913
+    second: Free Smoke Fx  Pixel 02_194
+  - first:
+      213: 6320502215484977363
+    second: Free Smoke Fx  Pixel 02_195
+  - first:
+      213: -9111016850023495502
+    second: Free Smoke Fx  Pixel 02_196
+  - first:
+      213: -63872453561724753
+    second: Free Smoke Fx  Pixel 02_197
+  - first:
+      213: 5941305306537475944
+    second: Free Smoke Fx  Pixel 02_198
+  - first:
+      213: -5965100119198896213
+    second: Free Smoke Fx  Pixel 02_199
+  - first:
+      213: 3826674368478164439
+    second: Free Smoke Fx  Pixel 02_200
+  - first:
+      213: -7214257144535790769
+    second: Free Smoke Fx  Pixel 02_201
+  - first:
+      213: 7997671864355158978
+    second: Free Smoke Fx  Pixel 02_202
+  - first:
+      213: -8691595163180162908
+    second: Free Smoke Fx  Pixel 02_203
+  - first:
+      213: 2418760069781766452
+    second: Free Smoke Fx  Pixel 02_204
+  - first:
+      213: 6784265192826385564
+    second: Free Smoke Fx  Pixel 02_205
+  - first:
+      213: 8657319295182773353
+    second: Free Smoke Fx  Pixel 02_206
+  - first:
+      213: -4018484504835733681
+    second: Free Smoke Fx  Pixel 02_207
+  - first:
+      213: 8762358769055214244
+    second: Free Smoke Fx  Pixel 02_208
+  - first:
+      213: 2535021978110469211
+    second: Free Smoke Fx  Pixel 02_209
+  - first:
+      213: 8276312985956640599
+    second: Free Smoke Fx  Pixel 02_210
+  - first:
+      213: 8300914939652729255
+    second: Free Smoke Fx  Pixel 02_211
+  - first:
+      213: -1640337456923235221
+    second: Free Smoke Fx  Pixel 02_212
+  - first:
+      213: 2374909079611043692
+    second: Free Smoke Fx  Pixel 02_213
+  - first:
+      213: -8086480126984129987
+    second: Free Smoke Fx  Pixel 02_214
+  - first:
+      213: 8511864928234007069
+    second: Free Smoke Fx  Pixel 02_215
+  - first:
+      213: 308375797976956576
+    second: Free Smoke Fx  Pixel 02_216
+  - first:
+      213: -5058740594034614344
+    second: Free Smoke Fx  Pixel 02_217
+  - first:
+      213: 4285743782482308823
+    second: Free Smoke Fx  Pixel 02_218
+  - first:
+      213: 2022519481949030951
+    second: Free Smoke Fx  Pixel 02_219
+  - first:
+      213: -4001387452073565689
+    second: Free Smoke Fx  Pixel 02_220
+  - first:
+      213: 6884596257234264500
+    second: Free Smoke Fx  Pixel 02_221
+  - first:
+      213: 38454296331383440
+    second: Free Smoke Fx  Pixel 02_222
+  - first:
+      213: 4357981597644365994
+    second: Free Smoke Fx  Pixel 02_223
+  - first:
+      213: 6048951846157797710
+    second: Free Smoke Fx  Pixel 02_224
+  - first:
+      213: -6648226902120838930
+    second: Free Smoke Fx  Pixel 02_225
+  - first:
+      213: -6876563386663730045
+    second: Free Smoke Fx  Pixel 02_226
+  - first:
+      213: 1016618313439699520
+    second: Free Smoke Fx  Pixel 02_227
+  - first:
+      213: 8359150361902721463
+    second: Free Smoke Fx  Pixel 02_228
+  - first:
+      213: -3958758811561438753
+    second: Free Smoke Fx  Pixel 02_229
+  - first:
+      213: -6077516510549382064
+    second: Free Smoke Fx  Pixel 02_230
+  - first:
+      213: 7255501749654219547
+    second: Free Smoke Fx  Pixel 02_231
+  - first:
+      213: -8682122579711820936
+    second: Free Smoke Fx  Pixel 02_232
+  - first:
+      213: 80447503067139148
+    second: Free Smoke Fx  Pixel 02_233
+  - first:
+      213: -3094656089398647949
+    second: Free Smoke Fx  Pixel 02_234
+  - first:
+      213: 1834342056477250661
+    second: Free Smoke Fx  Pixel 02_235
+  - first:
+      213: -2333926093077443043
+    second: Free Smoke Fx  Pixel 02_236
+  - first:
+      213: 5038634716497452178
+    second: Free Smoke Fx  Pixel 02_237
+  - first:
+      213: 3455806673493179608
+    second: Free Smoke Fx  Pixel 02_238
+  - first:
+      213: 4324819337832900334
+    second: Free Smoke Fx  Pixel 02_239
+  - first:
+      213: 3717108687501640492
+    second: Free Smoke Fx  Pixel 02_240
+  - first:
+      213: -2583967435718464313
+    second: Free Smoke Fx  Pixel 02_241
+  - first:
+      213: 3565603035163725333
+    second: Free Smoke Fx  Pixel 02_242
+  - first:
+      213: -4483767551657436132
+    second: Free Smoke Fx  Pixel 02_243
+  - first:
+      213: -6628796344319755864
+    second: Free Smoke Fx  Pixel 02_244
+  - first:
+      213: -2692537938340463947
+    second: Free Smoke Fx  Pixel 02_245
+  - first:
+      213: -7108562585732026199
+    second: Free Smoke Fx  Pixel 02_246
+  - first:
+      213: -536652517672931963
+    second: Free Smoke Fx  Pixel 02_247
+  - first:
+      213: -6367637679834144213
+    second: Free Smoke Fx  Pixel 02_248
+  - first:
+      213: -5886424226417269050
+    second: Free Smoke Fx  Pixel 02_249
+  - first:
+      213: 2973160270602355334
+    second: Free Smoke Fx  Pixel 02_250
+  - first:
+      213: -4438811865008432056
+    second: Free Smoke Fx  Pixel 02_251
+  - first:
+      213: 6991217291609973156
+    second: Free Smoke Fx  Pixel 02_252
+  - first:
+      213: -332328592295419364
+    second: Free Smoke Fx  Pixel 02_253
+  - first:
+      213: 5071993125016704930
+    second: Free Smoke Fx  Pixel 02_254
+  - first:
+      213: 2370384686333054967
+    second: Free Smoke Fx  Pixel 02_255
+  - first:
+      213: 2762047672743665547
+    second: Free Smoke Fx  Pixel 02_256
+  - first:
+      213: -8848009805152271138
+    second: Free Smoke Fx  Pixel 02_257
+  - first:
+      213: -1087788738147220409
+    second: Free Smoke Fx  Pixel 02_258
+  - first:
+      213: 4872930583461682116
+    second: Free Smoke Fx  Pixel 02_259
+  - first:
+      213: -8088684754272531769
+    second: Free Smoke Fx  Pixel 02_260
+  - first:
+      213: 1378241206250186857
+    second: Free Smoke Fx  Pixel 02_261
+  - first:
+      213: -8829502870822454033
+    second: Free Smoke Fx  Pixel 02_262
+  - first:
+      213: -3988438323856490070
+    second: Free Smoke Fx  Pixel 02_263
+  - first:
+      213: 2617320612032061002
+    second: Free Smoke Fx  Pixel 02_264
+  - first:
+      213: -1181294467610895654
+    second: Free Smoke Fx  Pixel 02_265
+  - first:
+      213: 553628448785628704
+    second: Free Smoke Fx  Pixel 02_266
+  - first:
+      213: -4289774407558082703
+    second: Free Smoke Fx  Pixel 02_267
+  - first:
+      213: 5182553475195566005
+    second: Free Smoke Fx  Pixel 02_268
+  - first:
+      213: 5403662091061599933
+    second: Free Smoke Fx  Pixel 02_269
+  - first:
+      213: 5291132491706211660
+    second: Free Smoke Fx  Pixel 02_270
+  - first:
+      213: -2742440843467885932
+    second: Free Smoke Fx  Pixel 02_271
+  - first:
+      213: 3861480344708729514
+    second: Free Smoke Fx  Pixel 02_272
+  - first:
+      213: 5394193732304874890
+    second: Free Smoke Fx  Pixel 02_273
+  - first:
+      213: 2920183544644102751
+    second: Free Smoke Fx  Pixel 02_274
+  - first:
+      213: -4924641818445289929
+    second: Free Smoke Fx  Pixel 02_275
+  - first:
+      213: 1143781390801783854
+    second: Free Smoke Fx  Pixel 02_276
+  - first:
+      213: 3749716322666771320
+    second: Free Smoke Fx  Pixel 02_277
+  - first:
+      213: 4392440278299214719
+    second: Free Smoke Fx  Pixel 02_278
+  - first:
+      213: -1629928102396350407
+    second: Free Smoke Fx  Pixel 02_279
+  - first:
+      213: -1351197508412263393
+    second: Free Smoke Fx  Pixel 02_280
+  - first:
+      213: 3775059634135296558
+    second: Free Smoke Fx  Pixel 02_281
+  - first:
+      213: -8422844664554341058
+    second: Free Smoke Fx  Pixel 02_282
+  - first:
+      213: 5311319934923242068
+    second: Free Smoke Fx  Pixel 02_283
+  - first:
+      213: 4856678233052324457
+    second: Free Smoke Fx  Pixel 02_284
+  - first:
+      213: -2748938833906707160
+    second: Free Smoke Fx  Pixel 02_285
+  - first:
+      213: -3828845102144243502
+    second: Free Smoke Fx  Pixel 02_286
+  - first:
+      213: 8407844535468331924
+    second: Free Smoke Fx  Pixel 02_287
+  - first:
+      213: -3362645086255003555
+    second: Free Smoke Fx  Pixel 02_288
+  - first:
+      213: -5979593346167148095
+    second: Free Smoke Fx  Pixel 02_289
+  - first:
+      213: -4645159797902525827
+    second: Free Smoke Fx  Pixel 02_290
+  - first:
+      213: 3550228805375877492
+    second: Free Smoke Fx  Pixel 02_291
+  - first:
+      213: -6072818168168024652
+    second: Free Smoke Fx  Pixel 02_292
+  - first:
+      213: -419970107772952161
+    second: Free Smoke Fx  Pixel 02_293
+  - first:
+      213: -8248290993132052420
+    second: Free Smoke Fx  Pixel 02_294
+  - first:
+      213: 7464425388772360419
+    second: Free Smoke Fx  Pixel 02_295
+  - first:
+      213: 2650801027049386637
+    second: Free Smoke Fx  Pixel 02_296
+  - first:
+      213: -3974152772996682486
+    second: Free Smoke Fx  Pixel 02_297
+  - first:
+      213: -1985232271782321980
+    second: Free Smoke Fx  Pixel 02_298
+  - first:
+      213: -5477923952467760971
+    second: Free Smoke Fx  Pixel 02_299
+  - first:
+      213: -1427063606330747047
+    second: Free Smoke Fx  Pixel 02_300
+  - first:
+      213: 8904348226951149881
+    second: Free Smoke Fx  Pixel 02_301
+  - first:
+      213: -6299314914914794349
+    second: Free Smoke Fx  Pixel 02_302
+  - first:
+      213: -7877147058258395161
+    second: Free Smoke Fx  Pixel 02_303
+  - first:
+      213: 8156052983761279086
+    second: Free Smoke Fx  Pixel 02_304
+  - first:
+      213: 7511396909165950514
+    second: Free Smoke Fx  Pixel 02_305
+  - first:
+      213: -7292814332198311296
+    second: Free Smoke Fx  Pixel 02_306
+  - first:
+      213: -6701240903235497044
+    second: Free Smoke Fx  Pixel 02_307
+  - first:
+      213: 111687576755092660
+    second: Free Smoke Fx  Pixel 02_308
+  - first:
+      213: -2174919870982122800
+    second: Free Smoke Fx  Pixel 02_309
+  - first:
+      213: -6543071532186278977
+    second: Free Smoke Fx  Pixel 02_310
+  - first:
+      213: -227530403057945843
+    second: Free Smoke Fx  Pixel 02_311
+  - first:
+      213: -5519843053994260938
+    second: Free Smoke Fx  Pixel 02_312
+  - first:
+      213: -7437266899195223276
+    second: Free Smoke Fx  Pixel 02_313
+  - first:
+      213: 2565672234189402845
+    second: Free Smoke Fx  Pixel 02_314
+  - first:
+      213: -1852312185343309309
+    second: Free Smoke Fx  Pixel 02_315
+  - first:
+      213: 6312326728829562161
+    second: Free Smoke Fx  Pixel 02_316
+  - first:
+      213: 8787808215408553572
+    second: Free Smoke Fx  Pixel 02_317
+  - first:
+      213: -9016937950425563137
+    second: Free Smoke Fx  Pixel 02_318
+  - first:
+      213: 6581453104670240698
+    second: Free Smoke Fx  Pixel 02_319
+  - first:
+      213: -6767042496575660777
+    second: Free Smoke Fx  Pixel 02_320
+  - first:
+      213: -7271563741878368990
+    second: Free Smoke Fx  Pixel 02_321
+  - first:
+      213: -679213156064192580
+    second: Free Smoke Fx  Pixel 02_322
+  - first:
+      213: 4917384888284602610
+    second: Free Smoke Fx  Pixel 02_323
+  - first:
+      213: -7407108848292501824
+    second: Free Smoke Fx  Pixel 02_324
+  - first:
+      213: 1927110412225349843
+    second: Free Smoke Fx  Pixel 02_325
+  - first:
+      213: -4470280822216462838
+    second: Free Smoke Fx  Pixel 02_326
+  - first:
+      213: 3118485734826980972
+    second: Free Smoke Fx  Pixel 02_327
+  - first:
+      213: 8302105909591005883
+    second: Free Smoke Fx  Pixel 02_328
+  - first:
+      213: 2140941008067137163
+    second: Free Smoke Fx  Pixel 02_329
+  - first:
+      213: 393218397911625071
+    second: Free Smoke Fx  Pixel 02_330
+  - first:
+      213: -48124671410578292
+    second: Free Smoke Fx  Pixel 02_331
+  - first:
+      213: -6689181418369469424
+    second: Free Smoke Fx  Pixel 02_332
+  - first:
+      213: -4477683427359040297
+    second: Free Smoke Fx  Pixel 02_333
+  - first:
+      213: 8634900633738825782
+    second: Free Smoke Fx  Pixel 02_334
+  - first:
+      213: -5089583237531720696
+    second: Free Smoke Fx  Pixel 02_335
+  - first:
+      213: 491015029659777425
+    second: Free Smoke Fx  Pixel 02_336
+  - first:
+      213: 5076462731138367849
+    second: Free Smoke Fx  Pixel 02_337
+  - first:
+      213: 7127796189391624378
+    second: Free Smoke Fx  Pixel 02_338
+  - first:
+      213: -148611412339989366
+    second: Free Smoke Fx  Pixel 02_339
+  - first:
+      213: -7996819040781415075
+    second: Free Smoke Fx  Pixel 02_340
+  - first:
+      213: 7581664344713385308
+    second: Free Smoke Fx  Pixel 02_341
+  - first:
+      213: 4366362135918695378
+    second: Free Smoke Fx  Pixel 02_342
+  - first:
+      213: -1746925225518379913
+    second: Free Smoke Fx  Pixel 02_343
+  - first:
+      213: -2700878037056968971
+    second: Free Smoke Fx  Pixel 02_344
+  - first:
+      213: -4741055583943524137
+    second: Free Smoke Fx  Pixel 02_345
+  - first:
+      213: 2659715625038333662
+    second: Free Smoke Fx  Pixel 02_346
+  - first:
+      213: -2834725320380581404
+    second: Free Smoke Fx  Pixel 02_347
+  - first:
+      213: -73714157506934470
+    second: Free Smoke Fx  Pixel 02_348
+  - first:
+      213: -5059563871163666315
+    second: Free Smoke Fx  Pixel 02_349
+  - first:
+      213: 6485719869568405678
+    second: Free Smoke Fx  Pixel 02_350
+  - first:
+      213: 8038955316157075754
+    second: Free Smoke Fx  Pixel 02_351
+  - first:
+      213: -5939409014865645353
+    second: Free Smoke Fx  Pixel 02_352
+  - first:
+      213: -6249165159402345608
+    second: Free Smoke Fx  Pixel 02_353
+  - first:
+      213: -4320711231881548168
+    second: Free Smoke Fx  Pixel 02_354
+  - first:
+      213: -474906456020716916
+    second: Free Smoke Fx  Pixel 02_355
+  - first:
+      213: -6949315560686784887
+    second: Free Smoke Fx  Pixel 02_356
+  - first:
+      213: 716200728996240402
+    second: Free Smoke Fx  Pixel 02_357
+  - first:
+      213: -4906988153027950813
+    second: Free Smoke Fx  Pixel 02_358
+  - first:
+      213: -3799490375065506227
+    second: Free Smoke Fx  Pixel 02_359
+  - first:
+      213: 6397551881760321366
+    second: Free Smoke Fx  Pixel 02_360
+  - first:
+      213: 8250395119682365329
+    second: Free Smoke Fx  Pixel 02_361
+  - first:
+      213: 2569544396891444655
+    second: Free Smoke Fx  Pixel 02_362
+  - first:
+      213: -6882046918335889105
+    second: Free Smoke Fx  Pixel 02_363
+  - first:
+      213: -6720854928490795999
+    second: Free Smoke Fx  Pixel 02_364
+  - first:
+      213: -8095789731460611050
+    second: Free Smoke Fx  Pixel 02_365
+  - first:
+      213: 4247426822691470872
+    second: Free Smoke Fx  Pixel 02_366
+  - first:
+      213: -2510565843215573396
+    second: Free Smoke Fx  Pixel 02_367
+  - first:
+      213: -1238178705404201568
+    second: Free Smoke Fx  Pixel 02_368
+  - first:
+      213: 7547531846620100641
+    second: Free Smoke Fx  Pixel 02_369
+  - first:
+      213: 1527387416921295791
+    second: Free Smoke Fx  Pixel 02_370
+  - first:
+      213: -338121801283388381
+    second: Free Smoke Fx  Pixel 02_371
+  - first:
+      213: -8547433213042005129
+    second: Free Smoke Fx  Pixel 02_372
+  - first:
+      213: 1282604995889792535
+    second: Free Smoke Fx  Pixel 02_373
+  - first:
+      213: 1156255469776305517
+    second: Free Smoke Fx  Pixel 02_374
+  - first:
+      213: -1486364181599839479
+    second: Free Smoke Fx  Pixel 02_375
+  - first:
+      213: 7893685315912447269
+    second: Free Smoke Fx  Pixel 02_376
+  - first:
+      213: -4766519913937312235
+    second: Free Smoke Fx  Pixel 02_377
+  - first:
+      213: -3403214874330889420
+    second: Free Smoke Fx  Pixel 02_378
+  - first:
+      213: -3700342901614744870
+    second: Free Smoke Fx  Pixel 02_379
+  - first:
+      213: 5419179364967879401
+    second: Free Smoke Fx  Pixel 02_380
+  - first:
+      213: 8670537065318603673
+    second: Free Smoke Fx  Pixel 02_381
+  - first:
+      213: -2157592360616527654
+    second: Free Smoke Fx  Pixel 02_382
+  - first:
+      213: -1048400784811869728
+    second: Free Smoke Fx  Pixel 02_383
+  - first:
+      213: -689186526919176945
+    second: Free Smoke Fx  Pixel 02_384
+  - first:
+      213: -3132269858801050190
+    second: Free Smoke Fx  Pixel 02_385
+  - first:
+      213: -1889790962039740555
+    second: Free Smoke Fx  Pixel 02_386
+  - first:
+      213: -2994937829636572459
+    second: Free Smoke Fx  Pixel 02_387
+  - first:
+      213: 6637098814499210515
+    second: Free Smoke Fx  Pixel 02_388
+  - first:
+      213: -3914919392369027
+    second: Free Smoke Fx  Pixel 02_389
+  - first:
+      213: 488871496187877475
+    second: Free Smoke Fx  Pixel 02_390
+  - first:
+      213: -5987232548553000525
+    second: Free Smoke Fx  Pixel 02_391
+  - first:
+      213: 7820520316249957192
+    second: Free Smoke Fx  Pixel 02_392
+  - first:
+      213: -4330283832267048664
+    second: Free Smoke Fx  Pixel 02_393
+  - first:
+      213: -5438037735378626408
+    second: Free Smoke Fx  Pixel 02_394
+  - first:
+      213: -8284962240704767589
+    second: Free Smoke Fx  Pixel 02_395
+  - first:
+      213: -1568935037418593551
+    second: Free Smoke Fx  Pixel 02_396
+  - first:
+      213: 1612815952942046047
+    second: Free Smoke Fx  Pixel 02_397
+  - first:
+      213: -1645588328087675468
+    second: Free Smoke Fx  Pixel 02_398
+  - first:
+      213: 5228981156287930432
+    second: Free Smoke Fx  Pixel 02_399
+  - first:
+      213: 683417697118038538
+    second: Free Smoke Fx  Pixel 02_400
+  - first:
+      213: -3659408357775946689
+    second: Free Smoke Fx  Pixel 02_401
+  - first:
+      213: -5523723249154582641
+    second: Free Smoke Fx  Pixel 02_402
+  - first:
+      213: -9032551451239764489
+    second: Free Smoke Fx  Pixel 02_403
+  - first:
+      213: -4809965384824217326
+    second: Free Smoke Fx  Pixel 02_404
+  - first:
+      213: 7022702026105447238
+    second: Free Smoke Fx  Pixel 02_405
+  - first:
+      213: 8538927280452368620
+    second: Free Smoke Fx  Pixel 02_406
+  - first:
+      213: 7226297982665393660
+    second: Free Smoke Fx  Pixel 02_407
+  - first:
+      213: 1717604758731814226
+    second: Free Smoke Fx  Pixel 02_408
+  - first:
+      213: -1345849907142220862
+    second: Free Smoke Fx  Pixel 02_409
+  - first:
+      213: -7346586809651010009
+    second: Free Smoke Fx  Pixel 02_410
+  - first:
+      213: 2249837619484003306
+    second: Free Smoke Fx  Pixel 02_411
+  - first:
+      213: 1515076769898996431
+    second: Free Smoke Fx  Pixel 02_412
+  - first:
+      213: -5835687063640095311
+    second: Free Smoke Fx  Pixel 02_413
+  - first:
+      213: -2026229679494963899
+    second: Free Smoke Fx  Pixel 02_414
+  - first:
+      213: -7217680867915796261
+    second: Free Smoke Fx  Pixel 02_415
+  - first:
+      213: 796105671509844461
+    second: Free Smoke Fx  Pixel 02_416
+  - first:
+      213: 94804449701366111
+    second: Free Smoke Fx  Pixel 02_417
+  - first:
+      213: -4011688428804495331
+    second: Free Smoke Fx  Pixel 02_418
+  - first:
+      213: -1221451510381746682
+    second: Free Smoke Fx  Pixel 02_419
+  - first:
+      213: 63322465139205185
+    second: Free Smoke Fx  Pixel 02_420
+  - first:
+      213: -4338652329726932215
+    second: Free Smoke Fx  Pixel 02_421
+  - first:
+      213: 3888606187992337774
+    second: Free Smoke Fx  Pixel 02_422
+  - first:
+      213: 1194066502937785250
+    second: Free Smoke Fx  Pixel 02_423
+  - first:
+      213: -3031943959802012081
+    second: Free Smoke Fx  Pixel 02_424
+  - first:
+      213: 6960293103761825868
+    second: Free Smoke Fx  Pixel 02_425
+  - first:
+      213: 1338942110027017522
+    second: Free Smoke Fx  Pixel 02_426
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 955b4a4a0536da34eb248583a4cc73e8
+      internalID: 2111331689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55074644a7dfffc4ca6433aaa8fe5af6
+      internalID: 144629677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d1ffb7fe2e05e940a40543bfab9fb3d
+      internalID: 2110374670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10198315fddaa1b46a783646d3aedc1b
+      internalID: 294427681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 27faffa7361dc8a4d9cc74e43f690f17
+      internalID: -1369401317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_5
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 478ca2e746d05ec4d8270a7a1b2365ab
+      internalID: -1852129128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_6
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 585c7138265729b4ea944c3f68634fb2
+      internalID: -1213669165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_7
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fcc1bfd81d7c1bd41a48cedd7fc22711
+      internalID: -802720520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_8
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa77f1f3058c4734285ab864dcc2ec2f
+      internalID: -1737498907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_9
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4d9be33c1c23f8449b8b65809c23d184
+      internalID: 2106574545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_10
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f81f74dba19d4844bad8e61093cd6747
+      internalID: -875403921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_11
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca4b0e87803c32a4e90e18f7442b3a6a
+      internalID: 1136251446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_12
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e8e16c9269eadf449b1fca18494527a
+      internalID: 243269275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_13
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd173117a0065674aa61e31cca6ac9ba
+      internalID: -166103592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_14
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cddabfa7d6a31ac46b7b27eace4307e4
+      internalID: -528927405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_15
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bda4d40ec8c4ab747b1491f707c19da8
+      internalID: -660624208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_16
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45425b4c88b7c9a4f94e02b17b4b4efb
+      internalID: -621629488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_17
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 801bc9e1e9153dc4687bc732ea447c2b
+      internalID: 1997020726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_18
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3e49a05b817b9d46951f2a652af8b63
+      internalID: 409483766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_19
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 512
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a06f3d22dcacd09449060c5c5604f159
+      internalID: -2123606834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 620a5f2cd04392647876fa5a48f8fae6
+      internalID: -310760444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_21
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7c448858818525f42ac3b2798c788e2c
+      internalID: -1654591863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_22
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d1320c0f06b5634bb856327ed939c7c
+      internalID: -1671830009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_23
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 045228a7f5d852d4b82ba43962505cdb
+      internalID: -1259711586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_24
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba5ee011679edc544a7124629e203941
+      internalID: 1251452228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_25
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8e98ab468ce0814788a8ec12ff315fa
+      internalID: 600590566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_26
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 922e428cf9c4fa746ad0a05ee10af256
+      internalID: 61391050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_27
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c56f2c6f01de124f8c065a08d0e47ff
+      internalID: -550856254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_28
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b80b1127f218f5d409a9e029d7786db0
+      internalID: 580320141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_29
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d0f1a704c4e6f84d947ca792611d9fb
+      internalID: -1171392422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_30
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb01197d15588094d81242d7685cacba
+      internalID: 5381960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_31
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f042364b14f63e848b7c6d7cef82c389
+      internalID: -791051324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_32
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a46835074b95e94399b6a3fed8de05c
+      internalID: -2062463530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_33
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7d8418be8980ae4a8693695934251de
+      internalID: -201735282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_34
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 08617b3aca1288c41883fb175d9b6a2b
+      internalID: 1983170508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_35
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2219dc9ff9060e40b60c9ab5861632f
+      internalID: 972284260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_36
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eeaec5461b676fc4da780beb620c75b4
+      internalID: -57288328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_37
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5083e6aab62fd7c4c91a3e36392e0372
+      internalID: -480280651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_38
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 448
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4007075b8df36704d995d6ccb009eae3
+      internalID: 47777126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_39
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25307ce7e9f6f504491f1ab73e66b219
+      internalID: -1984868589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_40
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 26c9740f880cc3c46a12f74264411f59
+      internalID: -1315049158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_41
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b887e30ab3957b4c92770c9ca0a697b
+      internalID: -143444610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_42
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16df48eea5d972b41b71bbc0c62b6823
+      internalID: 2100976094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_43
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bbb9f8de71d37644b0c323320f7367d
+      internalID: 667877871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_44
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dcaa7553cdf677429dfd3e8e6335add
+      internalID: 1059773442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_45
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b293c6a55ccb094d819a00f82923a03
+      internalID: -753304591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_46
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ba623ec79a8699148a359a242f90a5ff
+      internalID: 195400412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_47
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d8f15e4a03a42b4489197baff8d25f12
+      internalID: -568273354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_48
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60e2f91ff9383fc488203d618ec86d70
+      internalID: 1063206393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_49
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b2a56c0b2fbde74bab501ab5b2e951a
+      internalID: 438875204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_50
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc90cc2b7a1561143a2fe952e01785a6
+      internalID: -722944251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_51
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9555918806689bb4397ab50de21225fd
+      internalID: 1693562532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_52
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8542822b1a1cd642b3fb7f684c59fd1
+      internalID: -1893279549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_53
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e26e4a7b961750e409a49679c55bd661
+      internalID: -1036305381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_54
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4df6faf1f4b5e84ba6737eedbd21f6c
+      internalID: 1895867088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_55
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0e5303c56bf9097439826dc4ab18a010
+      internalID: -2112300845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_56
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 282faa46b59d0c749881794461014005
+      internalID: 1364308194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_57
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 384
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d5469aa30b71ad4c83e183744b488b2
+      internalID: -1950893748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_58
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 65b31c53135975440a02dc516e52e02f
+      internalID: -1987656255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_59
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 14ad066d6103cec448a35d04990c5241
+      internalID: 1537476678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_60
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 691cbea8630b0fb4b951dec8bf2c2f02
+      internalID: -540938356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_61
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc7c60e5f3bde3042bdeb402541b8afd
+      internalID: 1331484127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_62
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 51be004d94309d0458c2cd765def7611
+      internalID: 826257676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_63
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02d6df368a770014d8bc91eb07245a6c
+      internalID: -1665840303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_64
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3abcfe992fe0fa249a28f6dccea4ae5c
+      internalID: -1595817388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_65
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 679afedffe500664eaaf1d521fc96ae7
+      internalID: 866141734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_66
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c23b493420b81ca4685dfba1143d3ec2
+      internalID: -1230239135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_67
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c8ae29b3aff51b499cc6b75c93fe822
+      internalID: 1591471372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_68
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6ca88d6b72023e4eb6af83954f5187c
+      internalID: -698593205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_69
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0ea53ace0e27fa64181ae2b8282e4f2a
+      internalID: -855803121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_70
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cea3155ebb732f64daa14bb8b6bf4492
+      internalID: 997338453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_71
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b9bc2c6a58fdfb34fa86e0fef24fba8a
+      internalID: 1356940086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_72
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c7f78f18729bc043870e6c60642c53a
+      internalID: 419984176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_73
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fe12a59cf674c149a572ca11c3d1034
+      internalID: -1707763920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_74
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 37c5aebc40b871643b530bc7b71ddfe8
+      internalID: -327922865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_75
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5d49278ff1d125c4b8304f1f1119a0c5
+      internalID: 741797064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_76
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 320
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8bc2d94655f96d42a9075c5bcc00175
+      internalID: 36356651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_77
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be86f97ca6d3b19439205a2dc70e4711
+      internalID: 519177558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_78
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ef43d346c23ac546b638f48bb1c55d7
+      internalID: 1057625161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_79
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df1e86f6afd8a2b499a64604dbfdb599
+      internalID: 183806075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_80
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d30916189aef77348a7391bb9c59e89b
+      internalID: -1851080143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_81
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 88fb181c98e41c04e9fa875a3e7b9289
+      internalID: -1150907084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_82
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f89a4f44955c1414c9ffa46b4a95fdfb
+      internalID: 1634328402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_83
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 04bb57f799424304d95effeb8509988e
+      internalID: 1880044640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_84
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3ab176be7f0b8804883e59ae035038eb
+      internalID: 1925617576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_85
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 03e4433a72f44754cb8562cc04bd766f
+      internalID: 323270827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_86
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cca9d16ae33a4543b9ba1fdb0f6af31
+      internalID: -1064558122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_87
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b390607918256f34a8b25ec4e39a0c05
+      internalID: -25549246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_88
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3d2a4bba7d273794fa39d6ab6689f1a5
+      internalID: 1941534309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_89
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 98cd0bb6f7b52c540a851f046f315007
+      internalID: -291364532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_90
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 95f93b4151fead74784bb9383d4f0046
+      internalID: -2115203016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_91
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e25f1d379fa674478e90ba01c9315e2
+      internalID: -1653548764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_92
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55fd7ca341d718041ba622f3c7092ae9
+      internalID: -2043290612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_93
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5897aba6f339f964fa6c9be64a9c5b06
+      internalID: 686919953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_94
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 60e65a0f754972440a571fe7c94b3125
+      internalID: -8624067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_95
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 256
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12716deb9401ba745b345ca93c75198b
+      internalID: 996832366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_96
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aa6158bf64f4da2439f6edb432a1f807
+      internalID: -1926112008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_97
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 45a1cdf5cd5f8314ca6449943234ac4e
+      internalID: 229615143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_98
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81c90e786dff45440bc021279597f577
+      internalID: 1256057143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_99
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7ae077ba7027c747a77b67042f6ad86
+      internalID: 573478881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_100
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5592f636afe33f74a923d90734e6578f
+      internalID: 1096024690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_101
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b864ca68f37a28142a8638546135e26b
+      internalID: 62081596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_102
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d08d92dc544af944821fcdd41d98e05
+      internalID: 1298166305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_103
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aea486e011428ac4bbff54048157999e
+      internalID: -1041379484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_104
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b74a82e0126779449bd9ff9e6eaa3528
+      internalID: 1292764885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_105
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e30ed45f374f8704b8c9263449281d35
+      internalID: 998508550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_106
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d512f8be7138404a9e47dba1747d65c
+      internalID: -1891515083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_107
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6c1a4e89f079e24e9bc1221579b25b4
+      internalID: -1117198682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_108
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 696a2c2dde2315c40917923ff503f841
+      internalID: 1269485508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_109
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 479bfffb0265eaf468c60bd826faf3bb
+      internalID: -1808020824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_110
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1eb80ce466189844ca30064ade5bcc43
+      internalID: 328768938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_111
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 67a40310133f9544c9c591673ccb2c5f
+      internalID: -497832368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_112
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f75d101619b27b4cb419072f549d97a
+      internalID: 360371293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_113
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c0a972fc97dd8a4ab0271c0e10f4c29
+      internalID: -1774790376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_114
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca888b2dcc0d11b48b3144e29811e411
+      internalID: -327884319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_115
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3370a9b149c8cc4082a2cf2a51f79f7
+      internalID: -1588549851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_116
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fc0945dbce8a58f43afe534de322a3f0
+      internalID: 2136472126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_117
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1f41453a41c5ac345a9c833530809a2b
+      internalID: 348122867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_118
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 855bab163c5164042b1bdfc8f391965a
+      internalID: -2050201002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_119
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 28941b42cd9a48345a60e371fe13f3db
+      internalID: 181923392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_120
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c7fc6651706486f4ea665283b3322b88
+      internalID: 1624682710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_121
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 61e2b7423527f0e43836ad33adcb8f89
+      internalID: 634290232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_122
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cf90f41090b6b114d84f56d3bd5066af
+      internalID: 1161299527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_123
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6b2b12008fedec6429052fd8f3e318a9
+      internalID: -1883071277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_124
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1658a9e807491a940a9c468827be4b6b
+      internalID: 1704687479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_125
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 933acc319647f7443839ffe00b1c66ad
+      internalID: -1648927837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_126
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3fd9d612188415042993315e56a55d8d
+      internalID: -897799879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_127
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9636e05eade8671449cdf2a96b7f7ca6
+      internalID: 1245787357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_128
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4738352eaa3dd9f439cfcb27dd55ae9f
+      internalID: 464530556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_129
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2ab28b1509bba940b067b7e2b780302
+      internalID: -1981329330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_130
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e35bdfe45e8a2b743855a877390b3c23
+      internalID: 655122183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_131
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8861fda5184550c4f9b460c6788609a1
+      internalID: -1312955579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_132
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21b344fd91167ac4ba0f381ec633970b
+      internalID: -1095833568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_133
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d8279e67d02e0841bb7f81c8674328f
+      internalID: -1837848129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_134
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2306312d189c09e4b81fedb2422f2902
+      internalID: -420945264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_135
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4cfd10c1cfd45d74c8b1aa0dd93b7667
+      internalID: -2052303351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_136
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6a072e0a0dfd1c144aed086d02558f42
+      internalID: 1911531578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_137
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2bbff388e6abe1745af8d6b0cda0c3eb
+      internalID: -1056501855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_138
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fc2f955cdbd77f458ce4641ee10a515
+      internalID: -151147957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_139
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c591f15e18469542b95ab8d1bb85564
+      internalID: 1724787568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_140
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 105e4cda28bccce42aaf45d5b1783d13
+      internalID: 721845750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_141
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 919eaa19729677c48960c4ef4e613952
+      internalID: 4735646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_142
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2ddbcafc17a82e84e90d08cf0445afcd
+      internalID: 1301072077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_143
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e18b5a36f0ddde448aa4259e74b7d65
+      internalID: -217934951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_144
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1637776779ff6554387eb907032807cb
+      internalID: -680407091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_145
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 772ca3630c987204790e1207d50afc1b
+      internalID: -1030601307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_146
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ce7306b733b4dfd4182edd174c8963f1
+      internalID: -2009144482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_147
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bec6da6ea678ad4bbe6fb8b4684e85b
+      internalID: 2114009836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_148
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06912bb17943cc94fa05008bd8e07b5c
+      internalID: 793516633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_149
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 398c70bbd037f2648bd414f0cbbc6ba0
+      internalID: -1234557378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_150
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e85ded2dbad796745b37fe0daec324b2
+      internalID: -836579146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_151
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 589f71b9d2a4a374b9547ba6c25a9178
+      internalID: 923516439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_152
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fe9b58e16761acd428e75531169e5458
+      internalID: -786303658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_153
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6c2040c3dea4ad94d9e8ea3c4bf4286e
+      internalID: 61067366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_154
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7dd6073c96d99ad4d80efb17e27d5eae
+      internalID: -540957947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_155
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9de1544ceb471434e8586be369c7cc7d
+      internalID: 1100757291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_156
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f0ff499e92bcda7499e55f6e1ab86272
+      internalID: 2005590942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_157
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3a93beb94c536b45af3aaa8d31f2cbd
+      internalID: -1987871262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_158
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 72538fa15e52b634f9e3241f4941b305
+      internalID: -158621487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_159
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e82a9bfb396c8704aa37f16b797b0365
+      internalID: -679282728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_160
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21b399d644258c94caf226176fb02ad7
+      internalID: -58719036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_161
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f668051d2325b74da133b164c1ed8fb
+      internalID: -1471866935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_162
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7e42c7fda477eaf479d137d72d3ac91b
+      internalID: -573543568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_163
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd91080138598b649919b638fcda05a5
+      internalID: 184945594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_164
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2458b734c957dd5409879f37c2672846
+      internalID: 2145493034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_165
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c5d47055af119440b0fe0ff4a43a97e
+      internalID: -1346407236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_166
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ea1472d0423a97a43aa2fefdb3356ccb
+      internalID: -1726450578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_167
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9e0f026c2590a254a94356d1feb2b8ac
+      internalID: -1002516190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_168
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b3722735954921b4bbb960cf372a4442
+      internalID: 1574397090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Free Smoke Fx  Pixel 02_169
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2996ef0167421a844af8333afd31f945
+      internalID: -1115722505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: c8dea35ea7035e440a96279dd94e6ae0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Free Smoke Fx  Pixel 02_0: 2111331689
+      Free Smoke Fx  Pixel 02_1: 144629677
+      Free Smoke Fx  Pixel 02_10: -875403921
+      Free Smoke Fx  Pixel 02_100: 1096024690
+      Free Smoke Fx  Pixel 02_101: 62081596
+      Free Smoke Fx  Pixel 02_102: 1298166305
+      Free Smoke Fx  Pixel 02_103: -1041379484
+      Free Smoke Fx  Pixel 02_104: 1292764885
+      Free Smoke Fx  Pixel 02_105: 998508550
+      Free Smoke Fx  Pixel 02_106: -1891515083
+      Free Smoke Fx  Pixel 02_107: -1117198682
+      Free Smoke Fx  Pixel 02_108: 1269485508
+      Free Smoke Fx  Pixel 02_109: -1808020824
+      Free Smoke Fx  Pixel 02_11: 1136251446
+      Free Smoke Fx  Pixel 02_110: 328768938
+      Free Smoke Fx  Pixel 02_111: -497832368
+      Free Smoke Fx  Pixel 02_112: 360371293
+      Free Smoke Fx  Pixel 02_113: -1774790376
+      Free Smoke Fx  Pixel 02_114: -327884319
+      Free Smoke Fx  Pixel 02_115: -1588549851
+      Free Smoke Fx  Pixel 02_116: 2136472126
+      Free Smoke Fx  Pixel 02_117: 348122867
+      Free Smoke Fx  Pixel 02_118: -2050201002
+      Free Smoke Fx  Pixel 02_119: 181923392
+      Free Smoke Fx  Pixel 02_12: 243269275
+      Free Smoke Fx  Pixel 02_120: 1624682710
+      Free Smoke Fx  Pixel 02_121: 634290232
+      Free Smoke Fx  Pixel 02_122: 1161299527
+      Free Smoke Fx  Pixel 02_123: -1883071277
+      Free Smoke Fx  Pixel 02_124: 1704687479
+      Free Smoke Fx  Pixel 02_125: -1648927837
+      Free Smoke Fx  Pixel 02_126: -897799879
+      Free Smoke Fx  Pixel 02_127: 1245787357
+      Free Smoke Fx  Pixel 02_128: 464530556
+      Free Smoke Fx  Pixel 02_129: -1981329330
+      Free Smoke Fx  Pixel 02_13: -166103592
+      Free Smoke Fx  Pixel 02_130: 655122183
+      Free Smoke Fx  Pixel 02_131: -1312955579
+      Free Smoke Fx  Pixel 02_132: -1095833568
+      Free Smoke Fx  Pixel 02_133: -1837848129
+      Free Smoke Fx  Pixel 02_134: -420945264
+      Free Smoke Fx  Pixel 02_135: -2052303351
+      Free Smoke Fx  Pixel 02_136: 1911531578
+      Free Smoke Fx  Pixel 02_137: -1056501855
+      Free Smoke Fx  Pixel 02_138: -151147957
+      Free Smoke Fx  Pixel 02_139: 1724787568
+      Free Smoke Fx  Pixel 02_14: -528927405
+      Free Smoke Fx  Pixel 02_140: 721845750
+      Free Smoke Fx  Pixel 02_141: 4735646
+      Free Smoke Fx  Pixel 02_142: 1301072077
+      Free Smoke Fx  Pixel 02_143: -217934951
+      Free Smoke Fx  Pixel 02_144: -680407091
+      Free Smoke Fx  Pixel 02_145: -1030601307
+      Free Smoke Fx  Pixel 02_146: -2009144482
+      Free Smoke Fx  Pixel 02_147: 2114009836
+      Free Smoke Fx  Pixel 02_148: 793516633
+      Free Smoke Fx  Pixel 02_149: -1234557378
+      Free Smoke Fx  Pixel 02_15: -660624208
+      Free Smoke Fx  Pixel 02_150: -836579146
+      Free Smoke Fx  Pixel 02_151: 923516439
+      Free Smoke Fx  Pixel 02_152: -786303658
+      Free Smoke Fx  Pixel 02_153: 61067366
+      Free Smoke Fx  Pixel 02_154: -540957947
+      Free Smoke Fx  Pixel 02_155: 1100757291
+      Free Smoke Fx  Pixel 02_156: 2005590942
+      Free Smoke Fx  Pixel 02_157: -1987871262
+      Free Smoke Fx  Pixel 02_158: -158621487
+      Free Smoke Fx  Pixel 02_159: -679282728
+      Free Smoke Fx  Pixel 02_16: -621629488
+      Free Smoke Fx  Pixel 02_160: -58719036
+      Free Smoke Fx  Pixel 02_161: -1471866935
+      Free Smoke Fx  Pixel 02_162: -573543568
+      Free Smoke Fx  Pixel 02_163: 184945594
+      Free Smoke Fx  Pixel 02_164: 2145493034
+      Free Smoke Fx  Pixel 02_165: -1346407236
+      Free Smoke Fx  Pixel 02_166: -1726450578
+      Free Smoke Fx  Pixel 02_167: -1002516190
+      Free Smoke Fx  Pixel 02_168: 1574397090
+      Free Smoke Fx  Pixel 02_169: -1115722505
+      Free Smoke Fx  Pixel 02_17: 1997020726
+      Free Smoke Fx  Pixel 02_18: 409483766
+      Free Smoke Fx  Pixel 02_19: -2123606834
+      Free Smoke Fx  Pixel 02_2: 2110374670
+      Free Smoke Fx  Pixel 02_20: -310760444
+      Free Smoke Fx  Pixel 02_21: -1654591863
+      Free Smoke Fx  Pixel 02_22: -1671830009
+      Free Smoke Fx  Pixel 02_23: -1259711586
+      Free Smoke Fx  Pixel 02_24: 1251452228
+      Free Smoke Fx  Pixel 02_25: 600590566
+      Free Smoke Fx  Pixel 02_26: 61391050
+      Free Smoke Fx  Pixel 02_27: -550856254
+      Free Smoke Fx  Pixel 02_28: 580320141
+      Free Smoke Fx  Pixel 02_29: -1171392422
+      Free Smoke Fx  Pixel 02_3: 294427681
+      Free Smoke Fx  Pixel 02_30: 5381960
+      Free Smoke Fx  Pixel 02_31: -791051324
+      Free Smoke Fx  Pixel 02_32: -2062463530
+      Free Smoke Fx  Pixel 02_33: -201735282
+      Free Smoke Fx  Pixel 02_34: 1983170508
+      Free Smoke Fx  Pixel 02_35: 972284260
+      Free Smoke Fx  Pixel 02_36: -57288328
+      Free Smoke Fx  Pixel 02_37: -480280651
+      Free Smoke Fx  Pixel 02_38: 47777126
+      Free Smoke Fx  Pixel 02_39: -1984868589
+      Free Smoke Fx  Pixel 02_4: -1369401317
+      Free Smoke Fx  Pixel 02_40: -1315049158
+      Free Smoke Fx  Pixel 02_41: -143444610
+      Free Smoke Fx  Pixel 02_42: 2100976094
+      Free Smoke Fx  Pixel 02_43: 667877871
+      Free Smoke Fx  Pixel 02_44: 1059773442
+      Free Smoke Fx  Pixel 02_45: -753304591
+      Free Smoke Fx  Pixel 02_46: 195400412
+      Free Smoke Fx  Pixel 02_47: -568273354
+      Free Smoke Fx  Pixel 02_48: 1063206393
+      Free Smoke Fx  Pixel 02_49: 438875204
+      Free Smoke Fx  Pixel 02_5: -1852129128
+      Free Smoke Fx  Pixel 02_50: -722944251
+      Free Smoke Fx  Pixel 02_51: 1693562532
+      Free Smoke Fx  Pixel 02_52: -1893279549
+      Free Smoke Fx  Pixel 02_53: -1036305381
+      Free Smoke Fx  Pixel 02_54: 1895867088
+      Free Smoke Fx  Pixel 02_55: -2112300845
+      Free Smoke Fx  Pixel 02_56: 1364308194
+      Free Smoke Fx  Pixel 02_57: -1950893748
+      Free Smoke Fx  Pixel 02_58: -1987656255
+      Free Smoke Fx  Pixel 02_59: 1537476678
+      Free Smoke Fx  Pixel 02_6: -1213669165
+      Free Smoke Fx  Pixel 02_60: -540938356
+      Free Smoke Fx  Pixel 02_61: 1331484127
+      Free Smoke Fx  Pixel 02_62: 826257676
+      Free Smoke Fx  Pixel 02_63: -1665840303
+      Free Smoke Fx  Pixel 02_64: -1595817388
+      Free Smoke Fx  Pixel 02_65: 866141734
+      Free Smoke Fx  Pixel 02_66: -1230239135
+      Free Smoke Fx  Pixel 02_67: 1591471372
+      Free Smoke Fx  Pixel 02_68: -698593205
+      Free Smoke Fx  Pixel 02_69: -855803121
+      Free Smoke Fx  Pixel 02_7: -802720520
+      Free Smoke Fx  Pixel 02_70: 997338453
+      Free Smoke Fx  Pixel 02_71: 1356940086
+      Free Smoke Fx  Pixel 02_72: 419984176
+      Free Smoke Fx  Pixel 02_73: -1707763920
+      Free Smoke Fx  Pixel 02_74: -327922865
+      Free Smoke Fx  Pixel 02_75: 741797064
+      Free Smoke Fx  Pixel 02_76: 36356651
+      Free Smoke Fx  Pixel 02_77: 519177558
+      Free Smoke Fx  Pixel 02_78: 1057625161
+      Free Smoke Fx  Pixel 02_79: 183806075
+      Free Smoke Fx  Pixel 02_8: -1737498907
+      Free Smoke Fx  Pixel 02_80: -1851080143
+      Free Smoke Fx  Pixel 02_81: -1150907084
+      Free Smoke Fx  Pixel 02_82: 1634328402
+      Free Smoke Fx  Pixel 02_83: 1880044640
+      Free Smoke Fx  Pixel 02_84: 1925617576
+      Free Smoke Fx  Pixel 02_85: 323270827
+      Free Smoke Fx  Pixel 02_86: -1064558122
+      Free Smoke Fx  Pixel 02_87: -25549246
+      Free Smoke Fx  Pixel 02_88: 1941534309
+      Free Smoke Fx  Pixel 02_89: -291364532
+      Free Smoke Fx  Pixel 02_9: 2106574545
+      Free Smoke Fx  Pixel 02_90: -2115203016
+      Free Smoke Fx  Pixel 02_91: -1653548764
+      Free Smoke Fx  Pixel 02_92: -2043290612
+      Free Smoke Fx  Pixel 02_93: 686919953
+      Free Smoke Fx  Pixel 02_94: -8624067
+      Free Smoke Fx  Pixel 02_95: 996832366
+      Free Smoke Fx  Pixel 02_96: -1926112008
+      Free Smoke Fx  Pixel 02_97: 229615143
+      Free Smoke Fx  Pixel 02_98: 1256057143
+      Free Smoke Fx  Pixel 02_99: 573478881
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
